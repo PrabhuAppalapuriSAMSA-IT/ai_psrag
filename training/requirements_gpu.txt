@@ -1,0 +1,21 @@
+# CUDA training stack for vast.ai / RunPod / Lambda Labs
+# Install order matters: torch first, then flash-attn (needs torch present)
+#
+# pip install -r requirements_gpu.txt
+# pip install flash-attn>=2.6.0 --no-build-isolation
+
+torch>=2.4.0
+transformers>=4.45.0
+peft>=0.13.0
+trl>=0.11.0,<0.13.0
+bitsandbytes>=0.44.0
+accelerate>=1.0.0
+datasets>=3.0.0
+sentencepiece
+protobuf
+tensorboard
+tqdm
+
+# Fast HF downloads
+huggingface_hub
+hf_transfer

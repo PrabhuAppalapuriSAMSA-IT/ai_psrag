@@ -1,0 +1,41 @@
+# Local LLM
+ollama
+
+# Agent Framework
+langchain
+langchain-ollama
+langchain-community
+langchain-chroma
+
+# Vector Store
+chromadb
+
+# Embeddings (local, no API needed)
+sentence-transformers
+
+# Code parsing / AST for Odoo context ingestion
+tree-sitter
+tree-sitter-python
+
+# Utilities
+python-dotenv
+rich          # pretty terminal output
+tiktoken      # token counting
+openpyxl      # Excel (already used in migration script)
+
+# Faster Hugging Face downloads (parallel chunked transfers)
+huggingface_hub
+hf-transfer
+
+# API Server
+fastapi
+uvicorn
+httpx          # async-compatible HTTP client (WhatsApp Cloud API)
+redis>=5.0     # response cache for portal queries (ai_psrag.inference.cache)
+
+# Odoo RPC (for live DB access via OdooAgent)
+odoorpc
+pyyaml
+
+# MCP server (Claude Code / Claude Desktop integration)
+mcp

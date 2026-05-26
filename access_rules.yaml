@@ -1,0 +1,18 @@
+# PSRAG Assistant — Global Model-Level Hidden Fields
+#
+# Operation access is handled by Odoo (ir.model.access / ir.rule).
+# These rules only strip sensitive fields from results and writes.
+# Applies to ALL users including Odoo admins — no exceptions.
+
+models:
+  res.users:
+    hidden_fields: [password, api_key]
+
+  sale.order:
+    hidden_fields: [margin, purchase_price, discount]
+
+  product.product:
+    hidden_fields: [standard_price]
+
+  res.partner:
+    hidden_fields: [email, phone, mobile]

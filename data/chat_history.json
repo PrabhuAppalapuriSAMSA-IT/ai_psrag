@@ -1,0 +1,99 @@
+{
+  "172e5f19-5d4e-4186-b8f7-dd6cf4d13647": {
+    "title": "I am trying some thing new in ...",
+    "created_at": "2026-05-08T22:05:44.772555",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I am trying some thing new in my ui"
+      },
+      {
+        "role": "assistant",
+        "content": "Great! What do you want to achieve? Here are a few ideas:\n\n1. **OWL Component with Map** - Use `owl.geo` or custom OWL component with Google Maps API.\n2. **Dynamic Field Visibility** - Show/Hide fields based on another field's value using JS.\n3. **Custom QWeb Report** - Extend the existing report template with QWeb.\n4. **Action Window Customization** - Change colors, add buttons, etc.\n\nWhat do you want to implement specifically?"
+      }
+    ],
+    "updated_at": "2026-05-08T22:05:44.772562"
+  },
+  "0c652477-e567-4baa-aeb7-aece629ee0fa": {
+    "title": "hello there again",
+    "created_at": "2026-05-08T22:18:09.620063",
+    "messages": [
+      {
+        "role": "user",
+        "metadata": null,
+        "content": [
+          {
+            "text": "hello there again",
+            "type": "text"
+          }
+        ],
+        "options": null
+      },
+      {
+        "role": "assistant",
+        "metadata": null,
+        "content": [
+          {
+            "text": "Hello! How can I assist you today with Odoo 18/19?",
+            "type": "text"
+          }
+        ],
+        "options": null
+      },
+      {
+        "role": "user",
+        "content": "I need secutiry rules setup in odoo 19.0"
+      },
+      {
+        "role": "assistant",
+        "content": "..."
+      }
+    ],
+    "updated_at": "2026-05-08T22:18:35.179768"
+  },
+  "c70d7ab5-bfff-4aa4-bce5-401d39bbb9ed": {
+    "title": "who am i\n",
+    "created_at": "2026-05-09T12:17:06.136309",
+    "messages": [
+      {
+        "role": "user",
+        "content": "who am i\n"
+      },
+      {
+        "role": "assistant",
+        "content": "You are the PSRAG Odoo19.0 developer, Alex. You have full access to all modules, especially `psrag_account_edi_single_attachment` and `psrag_skr04`. Your task is to implement the logic in `account_edi_proxy_client` based on the existing patterns in PSRAG's accounting models and views."
+      }
+    ],
+    "updated_at": "2026-05-09T12:17:17.313648"
+  },
+  "5ae39ff7-a4ab-4482-8c62-931e157c6cf3": {
+    "title": "who am i\n",
+    "created_at": "2026-05-09T12:26:26.892924",
+    "messages": [
+      {
+        "role": "user",
+        "content": "who am i\n"
+      },
+      {
+        "role": "assistant",
+        "content": "You are the PSRAG Odoo19.0 developer, Alex. You have full access to all modules, especially `psrag_account_edi_single_attachment` and `psrag_skr04`. Your task is to implement the UI components for SKR04 accounting rules and to handle the single attachment on EDI messages for PSRAG clients."
+      }
+    ],
+    "updated_at": "2026-05-09T12:26:36.208883"
+  },
+  "acd02c78-e1b8-4dfc-83b1-c5aeb54940b9": {
+    "title": "hey\n",
+    "created_at": "2026-05-11T10:05:16.995789",
+    "messages": [
+      {
+        "role": "user",
+        "content": "hey\n"
+      },
+      {
+        "role": "assistant",
+        "content": "\"Hello\"\"!\"\" How\"\" can\"\" I\"\" assist\"\" you\"\" with\"\" Od\"\"oo\"\" 1\"\"9\"\".\"\"0\"\" development\"\" today\"\"?\"\"\"\"\""
+      }
+    ],
+    "updated_at": "2026-05-11T10:05:44.897709"
+  }
+}

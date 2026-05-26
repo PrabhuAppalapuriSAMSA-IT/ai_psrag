@@ -1,0 +1,1 @@
+from .odoo_agent import OdooAgent

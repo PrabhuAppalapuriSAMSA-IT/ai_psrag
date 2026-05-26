@@ -1,0 +1,97 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.env
+.env.local
+.env.*.local
+venv/
+.venv/
+env/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Claude Code (personal tooling, not for shared repo)
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Training artifacts (large, regeneratable from raw sources)
+training/adapters/
+training/models/
+training/data/*.jsonl
+training/data/*.offsets.json
+training/data_chunk/
+training/docs/
+
+# Model weights (any location)
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Cloud training (vast.ai / RunPod / Lambda Labs)
+.vast/
+.vastai/
+.runpod/
+vast_instance_*.json
+ssh_keys/
+*.pem
+*.ppk
+sync_logs/
+
+# HuggingFace cache (gigabytes per model — never commit)
+.cache/
+hf_cache/
+huggingface_cache/
+~/.cache/huggingface/
+
+# Experiment tracking / training run outputs
+wandb/
+runs/
+tb_logs/
+lightning_logs/
+mlruns/
+outputs/
+
+# Hugging Face / PyTorch / DeepSpeed checkpoints
+checkpoints/
+ckpt/
+training/checkpoints/
+training/runs/
+trainer_state.json
+training_args.bin
+optimizer.pt
+scheduler.pt
+rng_state.pth
+zero_to_fp32.py
+global_step*/
+
+# ChromaDB / vector stores
+data/chroma_db/
+data/chroma_articles/
+
+# Session / user state / runtime
+data/sessions/
+
+# Logs
+*.log
+logs/
+
+# Build artifacts
+build/
+dist/
+*.egg
